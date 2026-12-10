@@ -4,6 +4,17 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23652994.svg)](https://doi.org/10.5281/zenodo.23652994) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
+## Current official CI kernel certificate
+
+[certificates/kernel-certificate-run47090248630-ca7f1e7f/](certificates/kernel-certificate-run47090248630-ca7f1e7f/) holds the unmodified CI artifact from [run 47090248630](https://github.com/BenFrohman/FermatQuinticJacobian/actions/runs/47090248630) on commit `ca7f1e7f` (main), whose Lean sources match this branch. Quoted from its files:
+- `lean-toolchain: leanprover/lean4:v4.22.0`
+- `Build completed successfully.`
+- `RESULT: 0 hits`
+- `AUDIT PASS: 3 theorems in 1 modules depend only on propext, Classical.choice, Quot.sound (or on no axioms)`
+- `RESULT: 1 of 1 modules replayed through the kernel, 0 failures`
+
+The earlier certificate files in `certificates/` (run 43954457900) are kept unchanged as history.
+
 ## Kernel certificate
 
 [certificates/CERTIFICATE.md](certificates/CERTIFICATE.md): commit `7fd8253`, `leanprover/lean4:v4.22.0`. `lake build` passes; the sorry/axiom scan finds 0 hits; **3 theorems depend only on `propext`, `Classical.choice`, `Quot.sound`**; 1 of 1 modules replayed through the kernel, 0 failures ([CI run](https://github.com/BenFrohman/FermatQuinticJacobian/actions/runs/43937977108)).
@@ -63,7 +74,7 @@ Toolchain: Lean `v4.22.0`. Mathlib pin: `v4.22.0`.
 ## Zenodo archive
 
 - [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23652993.svg)](https://doi.org/10.5281/zenodo.23652993) FermatQuinticJacobian: Lean 4 Certificate for the Jacobian Smoothness of the Fermat Quintic Fourfold — all versions: [10.5281/zenodo.23652993](https://doi.org/10.5281/zenodo.23652993); latest version: [10.5281/zenodo.23652994](https://doi.org/10.5281/zenodo.23652994)
-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23867529.svg)](https://doi.org/10.5281/zenodo.23867529) FermatQuinticJacobian: Lean 4 Certificate for the Jacobian Smoothness of the Fermat Quintic Fourfold — all versions: [10.5281/zenodo.23867529](https://doi.org/10.5281/zenodo.23867529); latest version: [10.5281/zenodo.23905187](https://doi.org/10.5281/zenodo.23905187)
+- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23867529.svg)](https://doi.org/10.5281/zenodo.23867529) FermatQuinticJacobian: Lean 4 Certificate for the Jacobian Smoothness of the Fermat Quintic Fourfold — all versions: [10.5281/zenodo.23867529](https://doi.org/10.5281/zenodo.23867529); latest version: [10.5281/zenodo.23942893](https://doi.org/10.5281/zenodo.23942893)
 
 ## Citation
 
